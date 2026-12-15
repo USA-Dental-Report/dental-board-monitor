@@ -2,5 +2,7 @@
   "hash": "beb8a9d7d17fe5305642e704df56981ce4465a5797a2b73aac6f0faa954f2a37",
   "last_checked": "2026-12-08T02:48:59.604756+00:00",
   "last_changed": "2026-12-08T02:48:59.604756+00:00",
-  "consecutive_failures": 0
+  "consecutive_failures": 1,
+  "last_error": "HTTPSConnectionPool(host='www.tn.gov', port=443): Max retries exceeded with url: /health/news.html (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+  "last_failed": "2026-12-15T10:36:18.625014+00:00"
 }

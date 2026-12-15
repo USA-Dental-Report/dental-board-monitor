@@ -2,5 +2,7 @@
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "last_checked": "2026-12-08T02:48:41.440856+00:00",
   "last_changed": "2026-07-22T14:52:20.892509+00:00",
-  "consecutive_failures": 0
+  "consecutive_failures": 1,
+  "last_error": "403 Client Error: Forbidden for url: https://health.maryland.gov/newsroom/Pages/default.aspx",
+  "last_failed": "2026-12-15T10:36:01.437662+00:00"
 }

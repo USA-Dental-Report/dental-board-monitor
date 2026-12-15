@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 97,
+  "consecutive_failures": 98,
   "last_error": "403 Client Error: Forbidden for url: https://www.mass.gov/orgs/board-of-registration-in-dentistry/news",
-  "last_failed": "2026-12-08T02:48:41.644826+00:00"
+  "last_failed": "2026-12-15T10:36:01.540321+00:00"
 }
